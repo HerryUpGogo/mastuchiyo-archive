@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://herryupgogo.github.io/mastuchiyo-archive/sitemap.xml
